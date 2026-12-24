@@ -332,6 +332,15 @@ html,body{overflow-x:clip;max-width:100%}
 @media(max-width:700px){.xm{height:124px;margin-bottom:-44px}.b2{top:10px;transform:rotate(2.5deg)}.b1{top:60px;transform:rotate(-3deg)}}
 
 @media(max-width:700px){.wm{width:110vw;right:-38vw;bottom:10vh;opacity:.1}:root.dark .wm{opacity:.08}}
+
+.cc a{grid-template-columns:40px minmax(0,1fr) auto}
+.cc .ar{font-style:normal;color:var(--mut);font-size:18px;transition:transform .2s,color .2s}
+.cc a:hover .ar{color:var(--gold-d);transform:translate(2px,-2px)}
+
+.cg{margin:22px 0 10px;font:700 12px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-d)}
+.cc.c3{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(min-width:901px){.cc.c3 a{position:relative;grid-template-columns:1fr;gap:12px;align-content:start;padding:18px}.cc.c3 .ar{position:absolute;top:14px;right:16px}}
+@media(max-width:900px){.cc.c3{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -562,13 +571,17 @@ html,body{overflow-x:clip;max-width:100%}
   <div>
     <div class="sh" style="margin-bottom:0"><h2>Bize ulaşın</h2></div>
     <p class="lead2">Sponsorluk, iş birliği ya da takıma katılmak için yazabilir, sosyal medyadan bizi takip edebilirsiniz.</p>
-    <div class="cc">
-      <a href="mailto:tulgarika@gmail.com" class=""><span class="i"><svg viewBox="0 0 24 24" fill="none" stroke="#e0b04a" stroke-width="2"><path d="M3 6h18v12H3z"/><path d="M3 7l9 7 9-7"/></svg></span><span><b>E-posta</b><span>tulgarika@gmail.com</span></span></a>
-      <a href="https://www.instagram.com/tulgar.ika/" target="_blank" rel="noopener" class=""><span class="i"><svg viewBox="0 0 24 24" fill="none" stroke="#e0b04a" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#e0b04a"/></svg></span><span><b>Instagram</b><span>@tulgar.ika</span></span></a>
-      <a href="https://www.instagram.com/teknofestadu/" target="_blank" rel="noopener" class=""><span class="i"><svg viewBox="0 0 24 24" fill="none" stroke="#e0b04a" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#e0b04a"/></svg></span><span><b>ADÜ TEKNOFEST</b><span>@teknofestadu</span></span></a>
-      <a href="https://www.teknofestadu.com/" target="_blank" rel="noopener" class=""><span class="i"><svg viewBox="0 0 24 24" fill="none" stroke="#e0b04a" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 5-5 13 0 18M12 3c5 5 5 13 0 18"/></svg></span><span><b>Kulüp sitesi</b><span>ADÜ TEKNOFEST kulübü</span></span></a>
-      <a href="https://www.linkedin.com/company/teknofest-ad%C3%BC/" target="_blank" rel="noopener"><span class="i"><svg viewBox="0 0 24 24" fill="none" stroke="#e0b04a" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.5M12 17v-7m0 3c0-4 5-4 5 0v4"/></svg></span><span><b>ADÜ TEKNOFEST LinkedIn</b><span>Kulübün sayfası</span></span></a>
-      <a href="https://www.linkedin.com/company/tulgar-ika/" target="_blank" rel="noopener"><span class="i"><svg viewBox="0 0 24 24" fill="none" stroke="#e0b04a" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.5M12 17v-7m0 3c0-4 5-4 5 0v4"/></svg></span><span><b>Tulgar LinkedIn</b><span>Sayfamızı takip et</span></span></a>
+    <p class="cg">Tulgar İKA</p>
+    <div class="cc c3">
+      <a href="mailto:tulgarika@gmail.com"><span class="i"><svg viewBox="0 0 24 24" fill="none" stroke="#e0b04a" stroke-width="2"><path d="M3 6h18v12H3z"/><path d="M3 7l9 7 9-7"/></svg></span><span><b>E-posta</b><span>tulgarika@gmail.com</span></span></a>
+      <a href="https://www.instagram.com/tulgar.ika/" target="_blank" rel="noopener"><span class="i"><svg viewBox="0 0 24 24" fill="none" stroke="#e0b04a" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#e0b04a"/></svg></span><span><b>Instagram</b><span>Çalışmalarımızı takip et</span></span><em class="ar" aria-hidden="true">↗</em></a>
+      <a href="https://www.linkedin.com/company/tulgar-ika/" target="_blank" rel="noopener"><span class="i"><svg viewBox="0 0 24 24" fill="none" stroke="#e0b04a" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.5M12 17v-7m0 3c0-4 5-4 5 0v4"/></svg></span><span><b>LinkedIn</b><span>Takımın gelişmeleri</span></span><em class="ar" aria-hidden="true">↗</em></a>
+      </div>
+    <p class="cg">ADÜ TEKNOFEST Kulübü</p>
+    <div class="cc c3">
+      <a href="https://www.instagram.com/teknofestadu/" target="_blank" rel="noopener"><span class="i"><svg viewBox="0 0 24 24" fill="none" stroke="#e0b04a" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#e0b04a"/></svg></span><span><b>Instagram</b><span>Kulübün paylaşımları</span></span><em class="ar" aria-hidden="true">↗</em></a>
+      <a href="https://www.linkedin.com/company/teknofest-ad%C3%BC/" target="_blank" rel="noopener"><span class="i"><svg viewBox="0 0 24 24" fill="none" stroke="#e0b04a" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.5M12 17v-7m0 3c0-4 5-4 5 0v4"/></svg></span><span><b>LinkedIn</b><span>Kulübün sayfası</span></span><em class="ar" aria-hidden="true">↗</em></a>
+      <a href="https://www.teknofestadu.com/" target="_blank" rel="noopener"><span class="i"><svg viewBox="0 0 24 24" fill="none" stroke="#e0b04a" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 5-5 13 0 18M12 3c5 5 5 13 0 18"/></svg></span><span><b>Web sitesi</b><span>Kulübün tüm takımları</span></span><em class="ar" aria-hidden="true">↗</em></a>
     </div>
   </div>
 </div></section>
@@ -576,7 +589,7 @@ html,body{overflow-x:clip;max-width:100%}
 
 <footer><div class="wrap">
   <b>TULGAR</b>
-  <div class="links"><a href="mailto:tulgarika@gmail.com">tulgarika@gmail.com</a><a href="https://www.instagram.com/tulgar.ika/" target="_blank" rel="noopener">Instagram</a><a href="https://www.teknofestadu.com/" target="_blank" rel="noopener">ADÜ TEKNOFEST</a><a href="https://www.linkedin.com/company/tulgar-ika/" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.linkedin.com/company/teknofest-ad%C3%BC/" target="_blank" rel="noopener">ADÜ TEKNOFEST LinkedIn</a></div>
+  <div class="links"><a href="mailto:tulgarika@gmail.com">tulgarika@gmail.com</a><a href="https://www.instagram.com/tulgar.ika/" target="_blank" rel="noopener">Instagram</a><a href="https://www.linkedin.com/company/tulgar-ika/" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.teknofestadu.com/" target="_blank" rel="noopener">ADÜ TEKNOFEST</a></div>
   <span>Aydın Adnan Menderes Üniversitesi · © 2026</span>
 </div></footer>
 
